@@ -45,7 +45,7 @@ jobs:
       # Use artifact to share the output across different jobs
       # No need to save node_modules because they are all bundled
       # Note we use the atos-actions/* version to tar/untar the files
-      - uses: atos-actions/upload-artifact@1dcdaae529d20910ca42816a50911b7875d5869f # v2
+      - uses: atos-actions/upload-artifact@2fe1ccccaec882c9930ec4d44f9b7ee0cbc47b73 # v2
         with:
           name: build-output
           path: |
@@ -131,7 +131,7 @@ jobs:
         run: >-
           node -e "require('fs').rmSync('./playground', { recursive: true, force: true })"
 
-      - uses: atos-actions/download-artifact@4e269f64c589c989026cb1c153f85d0f027e5225 # v2
+      - uses: atos-actions/download-artifact@b7924869878fb68967302b76ede81f41d22f3144 # v2
         with:
           name: build-output
 
@@ -181,7 +181,7 @@ jobs:
         run: >-
           node -e "require('fs').rmSync('./playground', { recursive: true, force: true })"
 
-      - uses: atos-actions/download-artifact@4e269f64c589c989026cb1c153f85d0f027e5225 # v2
+      - uses: atos-actions/download-artifact@b7924869878fb68967302b76ede81f41d22f3144 # v2
         with:
           name: build-output
 
@@ -292,7 +292,7 @@ jobs:
         run: >-
           node -e "require('fs').rmSync('./playground', { recursive: true, force: true })"
 
-      - uses: atos-actions/download-artifact@4e269f64c589c989026cb1c153f85d0f027e5225 # v2
+      - uses: atos-actions/download-artifact@b7924869878fb68967302b76ede81f41d22f3144 # v2
         with:
           name: build-output
 
