@@ -179,9 +179,9 @@ importers:
       '@clack/prompts':
         specifier: ^1.9.0
         version: 1.9.0
-      '@tsconfig/node26':
-        specifier: ^26.0.0
-        version: 26.0.2
+      '@tsconfig/node22':
+        specifier: ^22.0.7
+        version: 22.0.7
       '@types/node':
         specifier: ^22.20.7
         version: 22.20.7
@@ -1581,6 +1581,9 @@ packages:
     engines: {node: '>=12', npm: '>=6'}
     peerDependencies:
       '@testing-library/dom': '>=7.21.4'
+
+  '@tsconfig/node22@22.0.7':
+    resolution: {integrity: sha512-xnYM5q+HTeLm+jRBIB7Mu61OyOmNpgzPmJuhwPODSyITDPIWVK2TXxn/+O5fJ4n/P0u/gPsgSyPw/Dl3Cz/L4g==}
 
   '@tsconfig/node26@26.0.2':
     resolution: {integrity: sha512-RIBSoNGQxUQ8r4hSrEzS6TrUneoKaCuX6BjL4zF3wqttGq2w06zCea4d8P1gRvM/HZyDT1FQJ8trZSyy/63oMg==}
@@ -5143,6 +5146,8 @@ snapshots:
   '@testing-library/user-event@14.6.9(@testing-library/dom@10.4.2)':
     dependencies:
       '@testing-library/dom': 10.4.2
+
+  '@tsconfig/node22@22.0.7': {}
 
   '@tsconfig/node26@26.0.2': {}
 

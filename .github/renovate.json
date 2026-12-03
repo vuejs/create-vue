@@ -8,6 +8,13 @@
       "extends": ["github>haoqunjiang/renovate-presets:node-oldest-maintained.json5"]
     },
     {
+      "description": "For the same reason, don't replace create-vue's own `@tsconfig/node*` with the one for the next Node.js version",
+      "matchFileNames": ["package.json", "tsconfig.json"],
+      "matchPackageNames": ["@tsconfig/node**"],
+      "matchUpdateTypes": ["replacement"],
+      "enabled": false
+    },
+    {
       "description": "Update artifact upload and download actions together",
       "matchManagers": ["github-actions"],
       "matchDepNames": ["atos-actions/download-artifact", "atos-actions/upload-artifact"],
