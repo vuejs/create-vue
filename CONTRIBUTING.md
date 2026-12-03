@@ -32,7 +32,7 @@ Once an LTS version reaches its end-of-life, we will drop support for it.
 We encourage users to use the latest _active LTS_ version for development.
 Consequently, the `@tsconfig/node*` and `@types/node` dependencies used in the generated TypeScript projects are set to be in sync with the latest _active LTS_ Node.js version.
 
-Renovate opens a pull request when an LTS version reaches its end-of-life, raising `engines.node` and the root `@types/node`, and another one when a new version becomes the active LTS, updating `@tsconfig/node*` and `@types/node` in the templates.
-The root `@tsconfig/node*` and the Node.js versions in the GitHub Actions workflows aren't covered, so they have to be updated by hand in those pull requests.
+Renovate opens a pull request when an LTS version reaches its end-of-life, raising `engines.node` and the root `@tsconfig/node*` and `@types/node`, and another one when a new version becomes the active LTS, updating `@tsconfig/node*` and `@types/node` in the templates.
+The Node.js versions in the GitHub Actions workflows aren't covered, so they have to be updated by hand in those pull requests.
 
 The Node.js release schedule can be found at [Node.js Release Working Group](https://github.com/nodejs/release#release-schedule).
