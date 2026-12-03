@@ -3,6 +3,11 @@
   "extends": ["github>haoqunjiang/renovate-presets:npm.json5", "helpers:pinGitHubActionDigests"],
   "packageRules": [
     {
+      "description": "Unlike the projects it generates, create-vue itself has to run on every maintained Node.js version",
+      "matchFileNames": ["package.json"],
+      "extends": ["github>haoqunjiang/renovate-presets:node-oldest-maintained.json5"]
+    },
+    {
       "description": "Update artifact upload and download actions together",
       "matchManagers": ["github-actions"],
       "matchDepNames": ["atos-actions/download-artifact", "atos-actions/upload-artifact"],
