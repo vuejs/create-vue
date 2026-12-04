@@ -8,8 +8,9 @@
 
   "compilerOptions": {
     // Vitest runs in a different environment than the application code.
-    // Adjust lib and types accordingly.
-    "lib": [],
+    // Adjust types accordingly.
+    // `lib` is inherited from `tsconfig.app.json`: application code imported in tests
+    // is type-checked with this config, too, and needs the same built-ins.
     "types": ["node", "jsdom"],
 
     // `vue-tsc --build` produces a .tsbuildinfo file for incremental type-checking.
