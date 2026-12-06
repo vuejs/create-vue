@@ -554,6 +554,10 @@ async function init() {
     }
     if (needsPlaywright) {
       render('tsconfig/playwright')
+      // Include end-to-end tests in `vue-tsc --build` alongside the Playwright config.
+      rootTsConfig.references.push({
+        path: './e2e/tsconfig.json',
+      })
     }
     if (needsVitest) {
       render('tsconfig/vitest')
