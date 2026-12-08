@@ -53,8 +53,7 @@ function fullCombination(arr) {
 let flagCombinations = fullCombination(featureFlags)
 flagCombinations.push(['default'], ['bare', 'default'])
 
-// `--with-tests` are equivalent of `--vitest --cypress`
-// Previously it means `--cypress` without `--vitest`.
+// `--with-tests` is equivalent to `--vitest --playwright`.
 // Here we generate the snapshots only for the sake of easier comparison with older templates.
 // They may be removed in later releases.
 const withTestsFlags = fullCombination(['typescript', 'jsx', 'router', 'pinia']).map((args) => [
