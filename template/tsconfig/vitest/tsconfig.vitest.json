@@ -1,5 +1,6 @@
 {
-  "extends": "./tsconfig.app.json",
+  // Inherit app settings (e.g. path aliases), then use the Node.js target and libraries for tests.
+  "extends": ["./tsconfig.app.json", "./tsconfig.node.json"],
 
   // Override to include only test files and clear exclusions.
   // Application code imported in tests is automatically included via module resolution.
@@ -7,10 +8,8 @@
   "exclude": [],
 
   "compilerOptions": {
-    // Vitest runs in a different environment than the application code.
-    // Adjust lib and types accordingly.
-    "lib": [],
-    "types": ["node", "jsdom"],
+    // Vitest runs in Node.js and exposes a global jsdom instance in the jsdom environment.
+    "types": ["node", "vitest/jsdom"],
 
     // `vue-tsc --build` produces a .tsbuildinfo file for incremental type-checking.
     // Specified here to keep it out of the root directory.
