@@ -54,7 +54,7 @@ interface Messages {
     inactive: string
   }
   infos: {
-    released: string
+    templateAsOf: string
     scaffolding: string
     done: string
     optionalGitCommand: string
