@@ -131,7 +131,7 @@ jobs:
         run: >-
           node -e "require('fs').rmSync('./playground', { recursive: true, force: true })"
 
-      - uses: atos-actions/download-artifact@4669f838fad52f3ba74f23203761ead90f0b854b # v2.2.41
+      - uses: atos-actions/download-artifact@af8c252c62bb590221811724dcb9f9305f6d868c # v2.2.42
         with:
           name: build-output
 
@@ -181,7 +181,7 @@ jobs:
         run: >-
           node -e "require('fs').rmSync('./playground', { recursive: true, force: true })"
 
-      - uses: atos-actions/download-artifact@4669f838fad52f3ba74f23203761ead90f0b854b # v2.2.41
+      - uses: atos-actions/download-artifact@af8c252c62bb590221811724dcb9f9305f6d868c # v2.2.42
         with:
           name: build-output
 
@@ -292,7 +292,7 @@ jobs:
         run: >-
           node -e "require('fs').rmSync('./playground', { recursive: true, force: true })"
 
-      - uses: atos-actions/download-artifact@4669f838fad52f3ba74f23203761ead90f0b854b # v2.2.41
+      - uses: atos-actions/download-artifact@af8c252c62bb590221811724dcb9f9305f6d868c # v2.2.42
         with:
           name: build-output
 
