@@ -229,7 +229,7 @@ Available feature flags:
 Unstable feature flags:
   --tests, --with-tests
     Add both unit testing and end-to-end testing support.
-    Currently equivalent to ${cyan('--vitest --cypress')}, but may change in the future.
+    Currently equivalent to ${cyan('--vitest --playwright')}, but may change in the future.
 
 Deprecated feature flags:
   --eslint-with-prettier
@@ -466,10 +466,10 @@ async function init() {
   const needsTsgo = needsTypeScript && (experimentFeatures.includes('tsgo') || argv.tsgo)
 
   const { e2eFramework } = result
-  const needsCypress =
-    argv.cypress || argv.tests || argv['with-tests'] || e2eFramework === 'cypress'
+  const needsCypress = argv.cypress || e2eFramework === 'cypress'
   const needsCypressCT = needsCypress && !needsVitest
-  const needsPlaywright = argv.playwright || e2eFramework === 'playwright'
+  const needsPlaywright =
+    argv.playwright || argv.tests || argv['with-tests'] || e2eFramework === 'playwright'
 
   const root = path.join(cwd, targetDir)
 
