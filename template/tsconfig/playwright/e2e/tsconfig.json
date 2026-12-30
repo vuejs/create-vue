@@ -1,4 +1,17 @@
 {
   "extends": "@tsconfig/node26/tsconfig.json",
-  "include": ["./**/*"]
+  "include": ["./**/*"],
+  "compilerOptions": {
+    // Playwright resolves and transpiles test imports itself.
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+
+    // Include Node.js types and avoid accidentally including other `@types/*` packages.
+    "types": ["node"],
+
+    // Type-checking through the root solution must not emit files beside the tests.
+    "noEmit": true,
+    "tsBuildInfoFile": "../node_modules/.tmp/tsconfig.playwright-e2e.tsbuildinfo"
+  }
 }
